@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DemoWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\views\\student\\showkq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\views\\student\\showkq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|d:\\demoweb\\demoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B34E19-66A5-49BB-A0C6-FF0E32892A6F}|DemoWeb\\DemoWeb.csproj|solutionrelative:demoweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 430,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Program.cs",
+              "RelativeDocumentMoniker": "DemoWeb\\Program.cs",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Program.cs",
+              "RelativeToolTip": "DemoWeb\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:28:49.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShowKQ.cshtml",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Views\\Student\\ShowKQ.cshtml",
+              "RelativeDocumentMoniker": "DemoWeb\\Views\\Student\\ShowKQ.cshtml",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Views\\Student\\ShowKQ.cshtml",
+              "RelativeToolTip": "DemoWeb\\Views\\Student\\ShowKQ.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T15:25:35.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "DemoWeb\\Models\\Student.cs",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Models\\Student.cs",
+              "RelativeToolTip": "DemoWeb\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:19:31.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "DemoWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "DemoWeb\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:17:10.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "DemoWeb\\Views\\Student\\Index.cshtml",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "DemoWeb\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T15:08:00.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DemoWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DemoWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:01:02.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\DemoWeb\\DemoWeb\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "DemoWeb\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\DemoWeb\\DemoWeb\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "DemoWeb\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:00:14.176Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
